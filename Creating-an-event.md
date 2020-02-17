@@ -10,9 +10,9 @@ All events should end in the tag END
 
 An event should be created as follows:
 
-`EVENTNAME`
-`name`
-`DESCRIPTION`
+`EVENTNAME`  
+`name`  
+`DESCRIPTION`  
 `describe event`
 `FIRST_REQUIREMENT_TAG`
 `min value(float)`
