@@ -10,45 +10,45 @@ All events should end in the tag END
 
 An event should be created as follows:
 
-EVENTNAME
-name
-DESCRIPTION
-describe event
-FIRST_REQUIREMENT_TAG
-min value(float)
-max value(float)
-[OPTIONAL_SECOND_REQUIREMENT_TAG
-min value(float)
-max value(float)]
-[OPTIONAL_THIRD_REQUIREMENT_TAG
-min value(float)
-max value(float)]
-FIRST_EFFECT_TAG
-value(float)
-OPTIONAL_SECOND_EFFECT_TAG
-value(float)
-OPTIONAL_THIRD_EFFECT_TAG
-value(float)
-END
+`EVENTNAME`
+`name`
+`DESCRIPTION`
+`describe event`
+`FIRST_REQUIREMENT_TAG`
+`min value(float)`
+`max value(float)`
+`[OPTIONAL_SECOND_REQUIREMENT_TAG`
+`min value(float)`
+`max value(float)]`
+`[OPTIONAL_THIRD_REQUIREMENT_TAG`
+`min value(float)`
+`max value(float)]`
+`FIRST_EFFECT_TAG`
+`value(float)`
+`OPTIONAL_SECOND_EFFECT_TAG`
+`value(float)`
+`OPTIONAL_THIRD_EFFECT_TAG`
+`value(float)`
+`END`
 
 **An example event:**
-EVENTNAME
-Tax
-DESCRIPTION
-You have been hit by tax
-FOOD
-0
-100
-SUSTAINABILLITY
-0
-200
-TIME
-100
-100
-GROWTH_REDUCTION
-0
-MONEY_REDUCTION
--10
-SUSTAINABILLITY_REDUCTION
-0
-END
+`EVENTNAME`
+`Tax`
+`DESCRIPTION`
+`You have been hit by tax`
+`FOOD`
+`0`
+`100`
+`SUSTAINABILLITY`
+`0`
+`200`
+`TIME`
+`100`
+`100`
+`GROWTH_REDUCTION`
+`0`
+`MONEY_REDUCTION`
+`-10`
+`SUSTAINABILLITY_REDUCTION`
+`0`
+`END`
