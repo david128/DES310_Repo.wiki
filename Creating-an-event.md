@@ -13,21 +13,21 @@ An event should be created as follows:
 `EVENTNAME`  
 `name`  
 `DESCRIPTION`  
-`describe event`
-`FIRST_REQUIREMENT_TAG`
-`min value(float)`
-`max value(float)`
-`[OPTIONAL_SECOND_REQUIREMENT_TAG`
-`min value(float)`
-`max value(float)]`
-`[OPTIONAL_THIRD_REQUIREMENT_TAG`
-`min value(float)`
-`max value(float)]`
-`FIRST_EFFECT_TAG`
-`value(float)`
-`OPTIONAL_SECOND_EFFECT_TAG`
-`value(float)`
-`OPTIONAL_THIRD_EFFECT_TAG`
+`describe event`  
+`FIRST_REQUIREMENT_TAG`  
+`min value(float)`  
+`max value(float)`  
+`[OPTIONAL_SECOND_REQUIREMENT_TAG`  
+`min value(float)`  
+`max value(float)]`  
+`[OPTIONAL_THIRD_REQUIREMENT_TAG`  
+`min value(float)`  
+`max value(float)]`  
+`FIRST_EFFECT_TAG`  
+`value(float)`  
+`OPTIONAL_SECOND_EFFECT_TAG` 
+`value(float)` 
+`OPTIONAL_THIRD_EFFECT_TAG` 
 `value(float)`
 `END`
 
