@@ -25,30 +25,30 @@ An event should be created as follows:
 `max value(float)]`  
 `FIRST_EFFECT_TAG`  
 `value(float)`  
-`OPTIONAL_SECOND_EFFECT_TAG` 
-`value(float)` 
-`OPTIONAL_THIRD_EFFECT_TAG` 
-`value(float)`
-`END`
+`OPTIONAL_SECOND_EFFECT_TAG`  
+`value(float)`  
+`OPTIONAL_THIRD_EFFECT_TAG`  
+`value(float)`  
+`END`  
 
-**An example event:**
-`EVENTNAME`
-`Tax`
-`DESCRIPTION`
-`You have been hit by tax`
-`FOOD`
-`0`
-`100`
-`SUSTAINABILLITY`
-`0`
-`200`
-`TIME`
-`100`
-`100`
-`GROWTH_REDUCTION`
-`0`
-`MONEY_REDUCTION`
-`-10`
-`SUSTAINABILLITY_REDUCTION`
-`0`
-`END`
+**An example event:**  
+`EVENTNAME`  
+`Tax`  
+`DESCRIPTION`  
+`You have been hit by tax`  
+`FOOD`  
+`0`  
+`100`  
+`SUSTAINABILLITY`  
+`0`  
+`200`  
+`TIME`  
+`100`  
+`100`  
+`GROWTH_REDUCTION`  
+`0`  
+`MONEY_REDUCTION`  
+`-10`  
+`SUSTAINABILLITY_REDUCTION`  
+`0`  
+`END`  
